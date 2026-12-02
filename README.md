@@ -1,39 +1,32 @@
 # NoobiBuilds
 
-**A one-person workshop in South Africa. Problems → Solutions → Products.**
+**A one-person South African digital workshop. Problems → Solutions → Products.**
 
-I build tools for the awkward things in work and everyday life: learning something useful, getting organised, studying and finding a way to start. AI is a technical collaborator. I shape the problem, inspect the result and keep refining what I do not understand.
+I build practical tools for everyday problems, from getting a workout started to preparing for a professional exam. I work with AI to explore and build, then inspect the result, test the important journeys and refine what ships.
 
-[Step into the workshop](https://noobibuilds.co.za/) · [Read the story](https://noobibuilds.co.za/about.html)
+[Step into the workshop](https://noobibuilds.co.za/) · [Read the studio story](https://noobibuilds.co.za/about.html)
 
-## On the shelf
+## Try the live products
 
-The website is the starting point for the products. GitHub is a look at the work behind them.
-
-| Product | What it is for | Where to look |
+| Product | What you can do | Start here |
 | --- | --- | --- |
-| **Phanda ka AI** | Practical AI for learning, work and small-business tasks. | [Workshop](https://noobibuilds.co.za/Products/phanda-ka-ai/) · [AI Fluency lesson](https://noobibuilds.co.za/NoobiManual/lesson/ai-fluency/) |
-| **NoobiKids** | A calmer place for children to learn, create, play and explore, including South African games. | [Product](https://noobibuilds.co.za/Products/noobikids/) · [Open the app](https://noobibuilds.co.za/Products/noobikids/app/) |
-| **NoobiAudit** | A structured website review and a practical next step for improvements. | [Audit workspace](https://noobibuilds.co.za/Products/noobiaudit/) |
-| **NotaryPrep SA** | South African notarial study and drafting practice. | [Product](https://noobibuilds.co.za/Products/notaryprep-sa/) · [Public project guide](https://github.com/NoobiBuild/NotaryPrepSA#readme) |
-| **Locked In** | A training companion for choosing a workout and recording progress. | [Current website app](https://noobibuilds.co.za/Products/locked-in/) · [Earlier public source](https://github.com/NoobiBuild/locked-in-training#readme) |
+| **Locked In** | Start a free eight-week home training programme, follow a workout and track progress on your device. The December update refined the workout player and recovery flow. | [Start training](https://noobibuilds.co.za/Products/locked-in/) |
+| **NotaryPrep SA** | Prepare for the South African notarial exam with study notes, flashcards, practice questions and drafting exercises. Chapter 1 is free. The full study app and offline pack cost R499 once-off on the website. | [Read Chapter 1](https://noobibuilds.co.za/notaryprep-sa-app.html) · [See the full pack](https://noobibuilds.co.za/Products/notaryprep-sa/) |
 
-Most product source is private. A working page, a source example and a product guide offer different kinds of evidence; the links above identify what is available to inspect.
+The separate R350 NotaryPrep PDF bundle contains the Study Notes and Drafting Guide. [PDF bundle on Gumroad](https://noobiwan.gumroad.com/l/qyilbt)
 
-## Under the hood
+## Coming soon
 
-**Locked In** is an early public HTML/CSS/JavaScript implementation with browser-local progress and JSON backup/restore. Its [README](https://github.com/NoobiBuild/locked-in-training#readme) explains the entry point, setup and limitations. It differs from the current website app; it is not a source release of that version.
+- **Phanda ka AI** · Practical AI learning, work and small-business tools. [Product page](https://noobibuilds.co.za/Products/phanda-ka-ai/)
+- **NoobiKids** · A calmer tablet space for children to learn, create, play and explore. [Product page](https://noobibuilds.co.za/Products/noobikids/)
+- **NoobiAudit** · A structured website review that points to practical improvements. [Product page](https://noobibuilds.co.za/Products/noobiaudit/)
 
-**NotaryPrep SA** has a [public guide](https://github.com/NoobiBuild/NotaryPrepSA#readme) explaining the offering and the limits of what has been checked. The repository does not contain the study application or paid materials.
+Each product page has a route back for people already using the earlier version.
 
-For the other products, the website currently provides the public view. A fuller technical case study needs a reviewed account of the decisions, appropriate examples and permission to share the underlying work.
+## What I’m building and learning
 
-## How I build
+The illustrated workshop now opens with a short scene built around Noobi and the product shelf. Visitors can skip or replay it, and reduced motion takes them straight to the bench. In Locked In I’ve focused on getting someone into today’s workout quickly. In NotaryPrep SA I’ve focused on the move from reading to recall and drafting practice.
 
-Start with a problem I can explain. Use AI to explore and build. Check the output, test the important flows and describe what still needs work. Keep experiments and previews distinct from releases.
+The current product source is private. The [earlier Locked In source](https://github.com/NoobiBuild/locked-in-training#readme) is a public HTML, CSS and JavaScript example. For the latest releases, use the live workshop and product links above.
 
-The pages linked here were reviewed on 24–25 September 2026. Page availability does not establish checkout, offline operation or user outcomes. Phanda's jobs page displayed a March update date during that review, so check listing dates and the original vacancy before applying.
-
-## Work with NoobiBuilds
-
-Have a digital snag, a rough idea or a site that needs attention? [Start a conversation](https://noobibuilds.co.za/contact.html) or email [hello@noobibuilds.co.za](mailto:hello@noobibuilds.co.za).
+Have a digital snag, an idea or a site that needs attention? [Start a conversation](https://noobibuilds.co.za/contact.html).
